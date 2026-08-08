@@ -1,0 +1,9 @@
+[Details]
+Icon = "icon.png"
+Name = "SongSyncClient"
+ID = "com.example.songsyncclient"
+Version = "1.0.0"
+Build = 18
+
+[Migrations]
+fyneDo = true

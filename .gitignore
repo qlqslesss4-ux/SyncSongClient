@@ -1,0 +1,16 @@
+.DS_Store
+
+# 本机运行配置与密钥
+config.json
+secret_local.go
+server/secret_local.go
+
+# Fyne / Go 构建产物
+*.app/
+*.dmg
+*.exe
+*.zip
+fyne-http-client
+server/server
+dist/
+dist2/
